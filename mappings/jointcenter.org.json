@@ -1,0 +1,14 @@
+{
+    "title": "title.rendered",
+    "url": "_links.self..href.first()",
+    "external_id": "id",
+    "project_id": "id",
+    "orgs": "authors..display_name.csv()",
+    "tags": "",
+    "people": "authors..display_name.csv()",
+    "thumb": "",
+    "datetime": "date",
+    "updated_at": "modified",
+    "body": "content.rendered",
+    "text": "content.rendered.sanitized().excerpt(300)"
+}

@@ -1,0 +1,14 @@
+{
+    "title": "title.rendered",
+    "url": "_links.self..href.first()",
+    "external_id": "id",
+    "project_id": "project_id|program.first()",
+    "orgs": "distributor_original_site_name",
+    "tags": "class_list.csv()",
+    "people": "people..name",
+    "thumb": "jetpack_featured_media_url",
+    "datetime": "date",
+    "updated_at": "modified",
+    "body": "excerpt.rendered",
+    "text": "excerpt.rendered.sanitized().excerpt(30)"
+}
